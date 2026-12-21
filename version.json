@@ -1,8 +1,8 @@
 {
-  "versionCode": 4,
-  "versionName": "1.3",
-  "apkUrl": "https://github.com/Elhechicero121/jm-irradiancia-releases/releases/download/v1.3/JM_Irradiancia_Solar_v1.3.apk",
-  "sha256": "b9332571370b9de7c7215c1a219387004a6604f940b8af8da9e8beab9fe8b6e4",
+  "versionCode": 5,
+  "versionName": "1.4",
+  "apkUrl": "https://github.com/Elhechicero121/jm-irradiancia-releases/releases/download/v1.4/JM_Irradiancia_Solar_v1.4.apk",
+  "sha256": "133a70b1528f1ce0d0463fe4e30ec6c515064ed6fd80325fa148d68f572023e7",
   "releaseDate": "2026-12-21",
-  "notes": "Auto-actualizador integrado en la app (actualiza en 1 toque sin pasar APKs), respaldo offline NASA POWER de 32 estados de México y estimador rápido abajo."
+  "notes": "Acceso protegido con PIN de 6 dígitos exclusivo para el equipo de JM Energía (solo se pide una vez por celular)."
 }

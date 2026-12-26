@@ -1,8 +1,8 @@
 {
-  "versionCode": 14,
-  "versionName": "2.2.1",
-  "apkUrl": "https://github.com/Elhechicero121/jm-irradiancia-releases/releases/download/v2.2.1/JM_Irradiancia_Solar_v2.2.1.apk",
-  "sha256": "d627f0be2ccf82568dda02144616a0bee581a129a63d7ff6aa8cabe9a260cefc",
+  "versionCode": 15,
+  "versionName": "2.3.0",
+  "apkUrl": "https://github.com/Elhechicero121/jm-irradiancia-releases/releases/download/v2.3.0/JM_Irradiancia_Solar_v2.3.0.apk",
+  "sha256": "94f499dd457b8bb819e12aec7c07d2b859f2dce27abb0033badbfcae2a5d9ce4",
   "releaseDate": "2026-12-26",
-  "notes": "Herramienta de Sombras mejorada: escalado proporcional real de 0.30 a 5.00 m con regla visual 0-5 m, atajos tactiles y botones finos >= 48x48 dp, diseno responsivo 1 y 2 columnas (celular/tablet), mayor contraste exterior WCAG AA/AAA y mejoras de accesibilidad en herramientas de campo."
+  "notes": "Nuevo logo oficial JM Energia Sustentable · CAMPO (fondo blanco), Inicio mas limpio y organico con hoja Compartir y Mas, selector compacto de 1 fila en Campo, filtros mejorados en Estados y Mapa, y botones >= 48x48 dp con alto contraste WCAG AA/AAA."
 }

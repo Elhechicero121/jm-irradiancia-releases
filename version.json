@@ -1,8 +1,8 @@
 {
-  "versionCode": 13,
-  "versionName": "2.2.0",
-  "apkUrl": "https://github.com/Elhechicero121/jm-irradiancia-releases/releases/download/v2.2.0/JM_Irradiancia_Solar_v2.2.0.apk",
-  "sha256": "09537d6c6b3148ddbb6a1a4afdad2fa50e01b4be6d1e891bfbdcbe88e4eb04a2",
-  "releaseDate": "2026-12-25",
-  "notes": "v2.2.0: Nuevo menú de Ingeniería en Campo (Nivelador en vivo, Sombras de tinacos, Protección MPPT frío extremo y Racha Nublada NASA 5 años), Reporte PDF ejecutivo 1 pág. con foto, Importador KML en mapa y botones de alto contraste WCAG."
+  "versionCode": 14,
+  "versionName": "2.2.1",
+  "apkUrl": "https://github.com/Elhechicero121/jm-irradiancia-releases/releases/download/v2.2.1/JM_Irradiancia_Solar_v2.2.1.apk",
+  "sha256": "d627f0be2ccf82568dda02144616a0bee581a129a63d7ff6aa8cabe9a260cefc",
+  "releaseDate": "2026-12-26",
+  "notes": "Herramienta de Sombras mejorada: escalado proporcional real de 0.30 a 5.00 m con regla visual 0-5 m, atajos tactiles y botones finos >= 48x48 dp, diseno responsivo 1 y 2 columnas (celular/tablet), mayor contraste exterior WCAG AA/AAA y mejoras de accesibilidad en herramientas de campo."
 }

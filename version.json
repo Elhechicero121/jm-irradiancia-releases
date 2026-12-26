@@ -1,8 +1,8 @@
 {
-  "versionCode": 17,
-  "versionName": "2.5.0",
-  "apkUrl": "https://github.com/Elhechicero121/jm-irradiancia-releases/releases/download/v2.5.0/JM_Irradiancia_Solar_v2.5.0.apk",
-  "sha256": "83b3b2951979ae7f9a8de51708799956dbf41ca0ce6e53e13715a8c90ade8061",
+  "versionCode": 18,
+  "versionName": "2.6.0",
+  "apkUrl": "https://github.com/Elhechicero121/jm-irradiancia-releases/releases/download/v2.6.0/JM_Irradiancia_Solar_v2.6.0.apk",
+  "sha256": "afed21360f3b4449c245de5de7987f3794b3c0d0dd9c39532e861099119306b7",
   "releaseDate": "2026-12-26",
-  "notes": "Contraste equilibrado y agradable en toda la app, Inicio minimalista con iconos de informacion (i) para explicaciones tecnicas, y textos sintetizados con datos clave para el instalador en Herramientas de Campo."
+  "notes": "v2.6.0: Silueta proporcional de Árbol en calculadora de sombras y calibración de brújula con brújula física real en mano (compartida entre Sombras y Nivelador)."
 }

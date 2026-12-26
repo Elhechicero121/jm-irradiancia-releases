@@ -1,8 +1,8 @@
 {
-  "versionCode": 12,
-  "versionName": "2.1.0",
-  "apkUrl": "https://github.com/Elhechicero121/jm-irradiancia-releases/releases/download/v2.1.0/JM_Irradiancia_Solar_v2.1.0.apk",
-  "sha256": "81b600cb203f046149d625296edb63466c082637b3e4ba53975a891b416213e0",
+  "versionCode": 13,
+  "versionName": "2.2.0",
+  "apkUrl": "https://github.com/Elhechicero121/jm-irradiancia-releases/releases/download/v2.2.0/JM_Irradiancia_Solar_v2.2.0.apk",
+  "sha256": "09537d6c6b3148ddbb6a1a4afdad2fa50e01b4be6d1e891bfbdcbe88e4eb04a2",
   "releaseDate": "2026-12-25",
-  "notes": "Nueva versión multiplataforma con botones optimizados para celular y tablet (navegación lateral, sin empalmes) y modalidades duales de suscripción."
+  "notes": "v2.2.0: Nuevo menú de Ingeniería en Campo (Nivelador en vivo, Sombras de tinacos, Protección MPPT frío extremo y Racha Nublada NASA 5 años), Reporte PDF ejecutivo 1 pág. con foto, Importador KML en mapa y botones de alto contraste WCAG."
 }

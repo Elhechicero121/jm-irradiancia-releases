@@ -1,8 +1,8 @@
 {
-  "versionCode": 18,
-  "versionName": "2.6.0",
-  "apkUrl": "https://github.com/Elhechicero121/jm-irradiancia-releases/releases/download/v2.6.0/JM_Irradiancia_Solar_v2.6.0.apk",
-  "sha256": "afed21360f3b4449c245de5de7987f3794b3c0d0dd9c39532e861099119306b7",
+  "versionCode": 20,
+  "versionName": "2.7.0",
+  "apkUrl": "https://github.com/Elhechicero121/jm-irradiancia-releases/releases/download/v2.7.0/JM_Irradiancia_Solar_v2.7.0.apk",
+  "sha256": "6d7ae29ba9d339275f2a6eb0869170c83322b89ddf32e824b6db173a26ae003d",
   "releaseDate": "2026-12-26",
-  "notes": "v2.6.0: Silueta proporcional de Árbol en calculadora de sombras y calibración de brújula con brújula física real en mano (compartida entre Sombras y Nivelador)."
+  "notes": "v2.7.0: Camara directa para foto PDF, dictamen de sombras/nivelador/cableado en PDF, calculadora de calibre AWG y caida de tension NOM-001, y vista Satelite en Mapa."
 }
